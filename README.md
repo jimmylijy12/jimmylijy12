@@ -15,10 +15,10 @@ I'm looking for software engineering internships for 2027.
 | **[PlateScan](https://github.com/jimmylijy12/platescan)** · [App Store](https://apps.apple.com/us/app/platescan-calorie-counter/id6791171094) | AI calorie tracker: snap a meal, get macros. The vision model runs behind a rate-limited Edge Function. | Swift, SwiftUI, Claude API, Supabase, RevenueCat |
 | **[HiveMind](https://github.com/jimmylijy12/hivemind)** · [App Store](https://apps.apple.com/us/app/hivemind-news-predictions/id6784940498) | One-story-at-a-time news app with prediction polls, fed by a Python RSS → LLM pipeline. | Expo, React Native, TypeScript, Supabase, Python, DeepSeek |
 | **[Waypoint](https://github.com/JimmyLiJunyu/waypoint-wizards)** · [Live](https://waypoint-wizards.vercel.app/) | Real-time collaborative trip planner with an AI itinerary generator (NUS Orbital, Apollo). | Next.js, PostgreSQL, Prisma, LiveBlocks, Google Maps |
-| **[DailyLog](https://daily-log.app)** | Journaling SaaS with Stripe billing and real-time autosave. | Next.js, TypeScript, Stripe, Sentry |
-| **[Momo: The Curse](https://j12-j12.itch.io/momo-the-curse)** | Horror roguelike with procedural levels and IK-rigged enemy AI. | Godot |
+| **[DailyLog](https://github.com/jimmylijy12/dailylog)** · [Live](https://daily-log.app) | Journaling SaaS with Stripe billing and real-time autosave. | Next.js, TypeScript, Stripe, Sentry |
+| **[Momo: The Curse](https://github.com/jimmylijy12/momo-the-curse)** · [Play](https://j12-j12.itch.io/momo-the-curse) | Horror roguelike with procedural levels and IK-rigged enemy AI. | Godot |
 
-More write-ups, plus a playable Momo, are on **[jimmylijunyu.com](https://jimmylijunyu.com)**.
+More write-ups, plus a playable Momo, are on **[jimmylijunyu.com](https://jimmylijunyu.com)** ([source](https://github.com/jimmylijy12/portfolio-website)).
 
 ### Tech I use
 
